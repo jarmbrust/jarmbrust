@@ -37,7 +37,7 @@ Recently, I've begun a deep dive into AI-native development and its methodologie
 
 ## 🛠️ Tech Stack Experience So Far
 
-### Currently working with:
+### Currently working with (and have past experience with):
 <dl>
   <dd>
     <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
