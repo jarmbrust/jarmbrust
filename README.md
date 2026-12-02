@@ -38,8 +38,6 @@ Recently, I've begun a deep dive into AI-native development and its methodologie
 ## 🛠️ Tech Stack Experience So Far
 
 ### Currently working with:
-
-#### Technologies I have past experience with:
 <dl>
   <dd>
     <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -52,7 +50,7 @@ Recently, I've begun a deep dive into AI-native development and its methodologie
   </dd>
 </dl>
 
-#### Technologies I am currently learning:
+### Currently learning:
 <dl>
   <dd>
     <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
