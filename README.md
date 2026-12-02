@@ -75,6 +75,7 @@ Recently, I've begun a deep dive into AI-native development and its methodologie
     <img src="https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=fff&style=for-the-badge" alt="Jest Badge">
     <img src="https://img.shields.io/badge/Cypress-69D3A7?logo=cypress&logoColor=fff&style=for-the-badge" alt="Cypress Badge">
     <img src="https://img.shields.io/badge/Playwright-0070D1?logo=playwright&logoColor=fff&style=for-the-badge" alt="Playwright Badge">
+    <img src="https://img.shields.io/badge/Storybook-FF4785?logo=storybook&logoColor=fff&style=for-the-badge" alt="Storybook Badge">
   </dd>
 </dl>
 
