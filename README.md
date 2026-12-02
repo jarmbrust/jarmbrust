@@ -50,7 +50,7 @@ Recently, I've begun a deep dive into AI-native development and its methodologie
   </dd>
 </dl>
 
-### Currently learning:
+### Currently working with (and learning):
 <dl>
   <dd>
     <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
